@@ -31,17 +31,22 @@ test('File download', async({page}) => {
 })
 
 // code give error
-// test('Open PDF1 page', async({browser}) => {
-//     const context = await browser.newContext()
-//     const page = await context.newPage()
+test('Open PDF1 page', async({browser}) => {
+    const context = await browser.newContext()
+    const page = await context.newPage()
 
-//     const [pdfPage] = await Promise.all([
-//         await context.waitForEvent('page'),
-//         await page.locator('button', {hasText: "Open PDF"}).click()
-//     ])
-//     expect(pdfPage).toBeTruthy()
-//     // await pdfPage.close()
-// })
+    await page.goto('https://sdetqa.vercel.app/autoplay')
+    await expect(page).toHaveURL(/autoplay/)
+
+    const [pdfPage] = await Promise.all([
+        context.waitForEvent('page'),
+        page.locator('button', {hasText: 'Open PDF'}).click()
+    ])
+    expect(pdfPage).toBeTruthy()
+    await page.waitForTimeout(2000)
+    await browser.close()
+})
+
 
 test('Open PDF2', async({page}) => {
     const [pdfPage] = await Promise.all([
