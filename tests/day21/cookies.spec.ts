@@ -27,6 +27,7 @@ test('Cookies demo', async() => {
     // Get all cookies
     let cookies = await context.cookies()
     console.log("Cookies==>", cookies); 
+    console.log(cookies.length);
 
     // clear the cookies
     await context.clearCookies()
