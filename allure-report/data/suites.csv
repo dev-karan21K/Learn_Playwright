@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4821","@P1 @Sanity Login test with in-valid credentials","chromium","2026-12-24","passed","2026-12-24","demowebshop User Login Tests","day26\reporting_tests.spec.ts","",""
+"","6041","@P2 @Regression logotest","chromium","2026-12-24","passed","2026-12-24","demowebshop Home Page Tests","day26\reporting_tests.spec.ts","",""
+"","8406","@P1 @Sanity demoblaze Login test","chromium","2026-12-24","failed","2026-12-24","demowebshop User Login Tests","day26\reporting_tests.spec.ts","",""
+"","5274","@P1 @Sanity Login test with valid credentials","chromium","2026-12-24","passed","2026-12-24","demowebshop User Login Tests","day26\reporting_tests.spec.ts","",""
+"","0","@P2 @Regression demowebshop search test","chromium","2026-12-24","skipped","2026-12-24","demowebshop User Login Tests","day26\reporting_tests.spec.ts","",""
+"","3338","@P2 @Regression title test","chromium","2026-12-24","passed","2026-12-24","demowebshop Home Page Tests","day26\reporting_tests.spec.ts","",""

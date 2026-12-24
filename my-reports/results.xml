@@ -1,0 +1,76 @@
+<testsuites id="" name="" tests="6" failures="1" skipped="1" errors="0" time="26.598916000000003">
+<testsuite name="day26\reporting_tests.spec.ts" timestamp="2026-12-24T02:44:05.387Z" hostname="chromium" tests="6" failures="1" skipped="1" time="23.689" errors="0">
+<testcase name="demowebshop Home Page Tests › @P2 @Regression logotest" classname="day26\reporting_tests.spec.ts" time="4.725">
+</testcase>
+<testcase name="demowebshop Home Page Tests › @P2 @Regression title test" classname="day26\reporting_tests.spec.ts" time="2.703">
+</testcase>
+<testcase name="demowebshop User Login Tests › @P1 @Sanity Login test with in-valid credentials" classname="day26\reporting_tests.spec.ts" time="3.672">
+</testcase>
+<testcase name="demowebshop User Login Tests › @P1 @Sanity Login test with valid credentials" classname="day26\reporting_tests.spec.ts" time="4.401">
+</testcase>
+<testcase name="demowebshop User Login Tests › @P2 @Regression demowebshop search test" classname="day26\reporting_tests.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="demowebshop User Login Tests › @P1 @Sanity demoblaze Login test" classname="day26\reporting_tests.spec.ts" time="8.188">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › day26\reporting_tests.spec.ts:74:5 › demowebshop User Login Tests › @P1 @Sanity demoblaze Login test 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: 'Log out' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: 'Log out' }) with timeout 5000ms
+      - waiting for getByRole('link', { name: 'Log out' })
+
+
+      78 |         await page.locator('#loginpassword').fill('test@123X');
+      79 |         await page.getByRole('button', { name: 'Log in' }).click();
+    > 80 |         await expect(page.getByRole('link', { name: 'Log out' })).toBeVisible();
+         |                                                                   ^
+      81 |         await expect(page.locator('#nameofuser')).toContainText('Welcome pavanol');
+      82 |
+      83 |     });
+        at D:\KARAN\PWT\PW\tests\day26\reporting_tests.spec.ts:80:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\day26-reporting_tests-demo-ff254-Sanity-demoblaze-Login-test-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
