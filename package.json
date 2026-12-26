@@ -10,5 +10,9 @@
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "xlsx": "^0.18.5"
   }
 }
